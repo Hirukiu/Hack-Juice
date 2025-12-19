@@ -50,7 +50,7 @@ C’est cette tentative qui a fonctionné : après avoir renvoyé la requête mo
 
 ### 1. Mauvaise gestion du BasketId
 
-* Nom : IDOR / Broken Access Control
+* Nom : Broken Access Control
 * Composant affecté : Système de panier (Basket)
 * Sévérité : Élevée
 
@@ -87,4 +87,4 @@ Un utilisateur peut interagir avec les ressources d’un autre utilisateur.
 
 1. Associer le panier uniquement à l’utilisateur authentifié côté serveur.
 2. Refuser les requêtes contenant des paramètres dupliqués.
-3. Vérifier systématiquement les droits avant toute modification de panier.
+3. Vérifier les droits avant toute modification de panier.

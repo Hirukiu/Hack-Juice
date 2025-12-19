@@ -27,7 +27,7 @@ Après avoir renvoyé la requête modifiée, l’opération a fonctionné. Le fe
 ### Étapes suivies
 
 1. Interception de la requête d’envoi de feedback avec Burp Suite
-2. Ajout du champ `UserId` dans la requête.
+2. Modification du champ `UserId` dans la requête.
 3. Renvoi de la requête modifiée.
 
 ### Techniques utilisées

@@ -27,7 +27,7 @@ Après avoir renvoyé cette requête falsifiée, j’ai constaté que la review 
 1. Interception de la requête d’envoi de review avec Burp Suite.
 2. Analyse du corps de la requête et identification du champ `author`.
 3. Récupération de la liste des utilisateurs via `GET /api/Users`.
-4. Modification manuelle du champ `author` avec l’e-mail d’un autre utilisateur.
+4. Modification du champ `author` avec l’e-mail d’un autre utilisateur.
 5. Renvoi de la requête modifiée.
 6. Publication d’une review au nom d’un autre utilisateur.
 
